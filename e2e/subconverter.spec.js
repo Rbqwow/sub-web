@@ -161,10 +161,10 @@ test.describe('桌面布局', () => {
 
     const item = page.locator('.el-form-item', { hasText: '后端地址:' })
     const label = await box(item.locator('.el-form-item__label'))
-    const input = await box(page.getByPlaceholder('动动小手'))
+    const input = await box(page.getByPlaceholder('后端转换服务地址'))
     expect(label.x + label.width).toBeLessThanOrEqual(input.x)
     expect(Math.abs(label.y - input.y)).toBeLessThanOrEqual(4)
-    await expect(page.locator('.backend-link-text')).toBeVisible()
+    await expect(page.getByRole('button', { name: '前往项目仓库' })).toBeVisible()
 
     await expectOptionsInOneRow(page)
 
@@ -184,10 +184,9 @@ test.describe('移动端布局', () => {
     const item = page.locator('.el-form-item', { hasText: '后端地址:' })
     const label = await box(item.locator('.el-form-item__label'))
     const content = await box(item.locator('.el-form-item__content'))
-    const input = await box(page.getByPlaceholder('动动小手'))
+    const input = await box(page.getByPlaceholder('后端转换服务地址'))
     expect(label.y + label.height, '标签未置顶').toBeLessThanOrEqual(input.y)
     expect(input.width, '后端地址输入框被挤压').toBeGreaterThanOrEqual(content.width * 0.7)
-    await expect(page.locator('.backend-link-text')).toBeHidden()
     await expect(page.getByRole('button', { name: '前往项目仓库' })).toBeVisible()
 
     await expectOptionsInOneRow(page)

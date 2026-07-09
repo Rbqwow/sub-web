@@ -30,7 +30,7 @@
                   <el-autocomplete style="width: 100%" v-model="form.customBackend" :fetch-suggestions="backendSearch"
                     :placeholder="backendPlaceholder">
                     <template #append>
-                      <el-button @click="gotoGayhub" :icon="Link" aria-label="前往项目仓库"><span class="backend-link-text">前往项目仓库</span></el-button>
+                      <el-button @click="gotoGayhub" :icon="Link" aria-label="前往项目仓库"></el-button>
                     </template>
                   </el-autocomplete>
                 </el-form-item>
@@ -618,9 +618,4 @@ export default {
   }
 }
 
-@media (max-width: 480px) {
-  .backend-link-text {
-    display: none;
-  }
-}
 </style>
