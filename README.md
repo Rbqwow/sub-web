@@ -39,7 +39,7 @@ docker run -d \
 ### 本地开发
 
 ```bash
-git clone https://github.com/CareyWang/sub-web.git
+git clone https://github.com/Rbqwow/sub-web.git
 cd sub-web
 yarn install
 yarn dev
@@ -72,11 +72,11 @@ yarn dev
 VITE_SUBCONVERTER_DEFAULT_BACKEND=https://api.wcc.best
 
 # 项目与社区链接
-VITE_PROJECT=https://github.com/CareyWang/sub-web
+VITE_PROJECT=https://github.com/Rbqwow/sub-web
 VITE_BOT_LINK=https://t.me/subconverter_discuss
 
 # 后端版本页
-VITE_BACKEND_RELEASE=https://github.com/tindy2013/subconverter/actions
+VITE_BACKEND_RELEASE=https://hub.docker.com/r/rbqwow/subconverter
 
 # 远程配置示例与进阶文档
 VITE_SUBCONVERTER_REMOTE_CONFIG=https://raw.githubusercontent.com/tindy2013/subconverter/master/base/config/example_external_config.ini
